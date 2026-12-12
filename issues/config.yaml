@@ -7,7 +7,6 @@ slots:
     effort: medium
 rebuttal: true
 fix_rounds: 3
-implement: subagents
 setup: bun install
 checks:
   test: bun test --pass-with-no-tests
